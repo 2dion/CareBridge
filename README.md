@@ -6,15 +6,13 @@
 
 | 바로가기 | |
 | --- | --- |
-| 배포 사이트 | https://carebridge-codyssey.vercel.app (실제 AI 연결) |
-| 평가용 작성자 | `eval-worker@codyssey.carebridge.test` / `DeCfw5DYq9Et` (W 화면, 어르신 1명 배정) |
-| 평가용 관리자 | `eval-reviewer@codyssey.carebridge.test` / `DeCfw5DYq9Et` (M 화면) |
+| 운영 상태 | 2026-12-07 운영 종료. 배포 사이트와 평가용 계정은 닫았습니다. |
 | 시연 영상 | [시연 영상 (YouTube)](https://youtu.be/1nv4bjpkDQ8) |
 | 발표 자료 | [최종 발표 자료 (미리캔버스)](https://www.miricanvas.com/v2/ko/design2/v/c05f5033-60ed-4c87-b464-3cccf4a8ffa6) |
 | 기획안 | [기획안 v2.0.0](문서/기획/기획-v2.0.0.md) |
 | 팀 | 돌봄잇 · 대전 코디세이 AI 네이티브 1기 Final-Project |
 
-평가용 계정은 가상 데이터만 있는 '데모 교육원' 계정입니다. AI 호출은 계정마다 하루 횟수 제한이 있어, 막히면 [시연 영상](https://youtu.be/1nv4bjpkDQ8)을 참고해 주세요. 실제 개인정보는 입력하지 말아 주세요.
+프로젝트를 마치며 배포 사이트, DB, 예약 작업을 정리했습니다. 동작하는 모습은 [시연 영상](https://youtu.be/1nv4bjpkDQ8)에서 볼 수 있습니다. 직접 돌려 보려면 아래 [개발자 안내](#개발자-안내)처럼 키 없이 Mock 모드로 실행할 수 있습니다. 저장소는 보관(읽기 전용) 상태입니다.
 
 ## 어떤 문제를 푸나
 
@@ -189,10 +187,10 @@ Node.js 22 이상이 필요합니다. 환경 변수와 키, 검사 명령, 폴�
 
 | 용도 | 기준 브랜치 | 사이트 | Supabase |
 | --- | --- | --- | --- |
-| 코디세이 개발 | `main-codyssey` | https://carebridge-codyssey.vercel.app | `CareBridge-Codyssey` |
-| 공모전 보존 | `main-contest` (11/04 전 이름 `main`) | (보존용, 변경하지 않음) | `CareBridge` |
+| 코디세이 제출 | `main-codyssey` (기본 브랜치) | 운영 종료 | `CareBridge-Codyssey` (일시 중지, 백업 보관) |
+| 공모전 제출 | `main-contest` (11/04 전 이름 `main`) | 운영 종료 | 삭제 |
 
-**공모전 환경(`main-contest`, Vercel `care-bridge`, Supabase `CareBridge`)은 변경하지 않습니다.** 코디세이 작업 브랜치는 `main-codyssey`에서 만들고 PR도 `main-codyssey`로 올립니다. GitHub 기본 브랜치도 `main-codyssey`입니다. 자세한 기준은 [AGENTS.md](AGENTS.md#공모전-환경-변경-금지), [환경 분리 결정](문서/결정/2026-11-02-공모전코디세이분리.md), [기본 브랜치 전환 결정](문서/결정/2026-11-04-기본브랜치전환.md)에 있습니다.
+두 사이트와 DB는 2026-12-07에 운영을 마쳤습니다. 브랜치에는 제출 당시 코드가 그대로 남아 있습니다. 자세한 기준은 [AGENTS.md](AGENTS.md#공모전-환경-변경-금지), [환경 분리 결정](문서/결정/2026-11-02-공모전코디세이분리.md), [기본 브랜치 전환 결정](문서/결정/2026-11-04-기본브랜치전환.md)에 있습니다.
 
 | 폴더 | 넣는 것 |
 | --- | --- |
