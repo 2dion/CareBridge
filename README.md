@@ -106,11 +106,13 @@ flowchart LR
 
 <table>
   <tr>
-    <td width="34%" valign="top"><img src="data/demo/screens/w3-기록초안확인.png" alt="W3 기록 초안 확인: 확인 필요 항목 3개가 위에 모여 있고, 항목마다 한국어 기록과 베트남어 뜻, 확인 이유가 보이는 휴대폰 화면"></td>
+    <td width="26%" valign="top"><img src="data/demo/screens/w3-기록초안확인.png" alt="W3 기록 초안 확인: 확인 필요 항목 3개가 위에 모여 있고, 항목마다 한국어 기록과 베트남어 뜻, 확인 이유가 보이는 휴대폰 화면"></td>
+    <td width="26%" valign="top"><img src="data/demo/screens/w6-도우미.png" alt="W6 도우미: 사투리 질문에 우리말샘 출처와 짐작이라는 표시가 붙은 답, 베트남어로 숨이 차다는 질문에 관리자에게 바로 보고하라는 말이 맨 앞에 오는 답이 보이는 휴대폰 화면"></td>
     <td valign="top"><img src="data/demo/screens/m3-기간인쇄-별지16호.png" alt="M3 기간 인쇄: 장기요양급여 제공기록지 별지 제16호에 가상 어르신의 이틀치 승인 기록이 날짜 열마다 채워진 PDF 첫 장"></td>
   </tr>
   <tr>
     <td><b>W3 기록 초안 확인</b> (작성자)<br>확인이 필요한 칸이 위에 모이고, 칸마다 이유를 모국어와 함께 보여 줍니다.</td>
+    <td><b>W6 AI 도우미</b> (작성자)<br>사투리 뜻은 출처와 '짐작'을 붙이고, 건강·안전 질문은 "관리자에게 바로 보고하세요"로 시작합니다.</td>
     <td><b>M3 기간 인쇄</b> (관리자)<br>승인한 기록을 서식(별지 제16호)의 날짜 칸에 모아 PDF로 만듭니다.</td>
   </tr>
 </table>
